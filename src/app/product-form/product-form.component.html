@@ -1,0 +1,20 @@
+<p>product-form works!</p>
+
+
+<div class="mb-3">
+    <label for="id1" class="form-label">Price</label>
+    <input type="text" class="form-control" id="id1" placeholder="" name="price" [(ngModel)]="price">
+
+</div>
+
+<div class="mb-3">
+    <label for="id1" class="form-label">Quantity</label>
+    <input type="text" class="form-control" id="id1" placeholder="" name="quantity" [(ngModel)]="quantity">
+</div>
+
+<button type="button" class="btn btn-primary" (click)="calculateTotalPrice()">Calculate</button>
+
+<div class="mb-3">
+    <label for="id1" class="form-label">Total price</label>
+    <input type="text" class="form-control" id="id1" placeholder="" disabled name="totalPrice" [value]="totalPrice">
+</div>

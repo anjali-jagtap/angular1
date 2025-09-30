@@ -1,0 +1,17 @@
+
+<div class="container">
+<h2>Employee Details</h2>
+<p>Employee Name: {{employee.name}}</p>
+<p>Employee Designation: {{employee.designation}}</p>
+<p>Employee Age: {{employee.age}}</p>
+<p>Employee City: {{employee.city}}</p>
+</div>
+<br>
+<br>
+<div class="container">
+    <h2>Product Details</h2>
+    <p>Product Name: {{product.productName}}</p>
+    <p>Price: {{product.price}}</p>
+    <img [src]="product.imgURL">
+    <button [disabled]="!product.available">{{product.available?'Buy Now':'Out of Stock'}}</button>
+</div>

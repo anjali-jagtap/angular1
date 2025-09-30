@@ -1,0 +1,16 @@
+<div class="container border border-2 p-3" style="width: 800px">
+  
+    <div class="mt-2">
+      <label for="id1" class="form-label">Parent Message</label>
+      <div class="input-group input-group-sm mb-3">
+        <input type="email" class="form-control" id="id1" name="msg" [(ngModel)]="message1">
+        <button class="btn btn-primary" type="submit" (click)="sendData()">Send</button>
+      </div>
+    </div>
+
+    <div>
+      <app-component-b [parentData]="data"></app-component-b>
+    </div>
+  
+</div>
+
